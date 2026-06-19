@@ -1,0 +1,125 @@
+.grid {
+  display: grid;
+  gap: 1.2rem;
+}
+.grid-2-cols {
+  grid-template-columns: 15fr 85fr;
+}
+.grid-3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid-4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+  z-index: +1;
+  background-color: #fff;
+  box-shadow: 0.5rem 0.5rem 2rem rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  border-radius: 4px;
+}
+
+.card-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #262626;
+  margin-bottom: 1.2rem;
+}
+.card-text {
+  font-size: 1.6rem;
+  line-height: 1.4;
+}
+
+.icon {
+  display: inline-block;
+  font-size: 3.2rem;
+  padding: 0.8rem;
+  margin-bottom: 2.4rem;
+}
+
+.tag {
+  display: inline-block;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 1.3rem;
+  padding: 0.8rem;
+}
+
+.icon-orange {
+  color: #fa6021;
+  background-color: #fff9f6;
+}
+.icon-purple {
+  color: #6a38c2;
+  background-color: #e9ddff;
+}
+.icon-aqua {
+  color: #3ac2ba;
+  background-color: #f0fffe;
+}
+.icon-yellow {
+  color: #fbbc09;
+  background-color: #fff8e3;
+}
+.icon-red {
+  color: #ff0101;
+  background-color: #fff2f2;
+}
+.icon-blue {
+  color: #4680e7;
+  background-color: #e7edf8;
+}
+.icon-green {
+  color: #34a753;
+  background-color: #f1fef5;
+}
+.icon-indigo {
+  color: #443ee0;
+  background-color: #f6f5ff;
+}
+.icon-cyan {
+  color: #3ac2ba;
+  background-color: #f0fffe;
+}
+
+.heading-primary {
+  font-size: 6.2rem;
+  line-height: 1.4;
+  color: #262626;
+  margin-bottom: 1.6rem;
+}
+
+.heading-secondary {
+  color: #262626;
+  font-size: 4.2rem;
+  line-height: 1.4;
+  margin: 0 auto;
+  margin-bottom: 2.4rem;
+  max-width: 90rem;
+}
+.heading-secondary span {
+  color: #6a38c2;
+}
+.subheading {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin: 0 auto;
+  margin-bottom: 4.8rem;
+  max-width: 57rem;
+}
+
+/* Helper classes */
+
+.text-align-center {
+  text-align: center !important;
+}
+
+.mt {
+  margin-top: 4.8rem !important;
+}
+
+.mb {
+  margin-bottom: 1.6rem !important;
+}
